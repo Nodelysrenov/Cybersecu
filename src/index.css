@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 97.3%;
+    --foreground: 220 49% 24%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 49% 24%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 49% 24%;
+
+    --primary: 220 49% 24%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 97.3%;
+    --secondary-foreground: 220 49% 24%;
+
+    --muted: 0 0% 94%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 25 83% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 88%;
+    --input: 220 13% 88%;
+    --ring: 220 49% 24%;
+
+    --radius: 0.25rem;
+
+    /* Branch colors */
+    --branch-nodelys: 220 49% 24%;
+    --branch-artcompta: 153 42% 30%;
+    --branch-audit: 345 43% 28%;
+    --branch-batiment: 38 67% 45%;
+    --branch-invest: 212 72% 37%;
+    --branch-assurance: 195 65% 32%;
+    --branch-cyber: 195 7% 18%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-bold tracking-wide;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl;
+    letter-spacing: 3px;
+  }
+
+  h2 {
+    @apply text-3xl md:text-4xl;
+    letter-spacing: 2px;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+}
